@@ -1,3 +1,0 @@
-source_url,page_no,items_found,new_items,status,reason
-https://dhliz.com/robots.txt,,0,0,failed,HTTP 429 Too Many Requests on first request; waited 60s and retried once per rule
-https://dhliz.com/robots.txt,,0,0,failed,HTTP 429 Too Many Requests on retry; stopped entirely per 429 rule; /meme-templates not requested; /edit-meme/ never requested
