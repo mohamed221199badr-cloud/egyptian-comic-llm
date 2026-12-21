@@ -8,7 +8,7 @@ write into it.
   caption examples, training examples, annotations), 91 fields, plus
   145 approved pipeline addition fields (`schema/schema_additions.csv`),
   annotation pipeline and vision-teacher prompt.
-- `notebooks/01_schema_and_data_model.ipynb` — validates the schema
+- `01_schema_and_data_model.ipynb` — validates the schema
   offline; saved with outputs (40-column unified header OK).
 - `data/` — generated summary only (`schema_summary.csv/.json`);
   full definitions stay in `schema/`, not duplicated.
