@@ -16,9 +16,14 @@ numbered so new ones slot in without renaming what exists.
 | 2 — Data preprocessing (pipeline) | `02_data_preprocessing/` | Meme discovery, multi-signal visual matching, text regions, semantic slots, template enrichment, threshold/OCR calibration. |
 | Future | `03_...`, `04_...` | Annotation, training, and evaluation will be added as new numbered stages when they start. |
 
-Design records (architecture, pipeline design, ADRs) live in `docs/` and are
-written in Arabic; this README and stage READMEs are mostly English with a
-short Arabic summary.
+Design records live in `docs/`: `ARCHITECTURE_V2_EN.md` is the current
+architecture (English, Accepted 2026-12-21 — pluggable source adapters,
+200-pair calibration gate, availability gate for slots, reach dropped;
+no code implementation before owner's go-ahead per stage).
+`ARCHITECTURE_AR.md` (v1, Arabic) is superseded in part by v2.
+ADR-0001…0008 are Accepted (ADR-0001 rank-by-reach clause superseded
+by ADR-0008; ADR-0002 thresholds provisional until ADR-0006 calibration). This README and stage READMEs are mostly English with a short
+Arabic summary.
 
 ## Notebooks, in run order
 
@@ -33,7 +38,8 @@ running anything.
 
 ## Data
 
-Data tables ship with each stage (see each stage README for counts):
+Data tables sit beside the notebooks in each stage folder — no
+separate `data/` folder (see each stage README for counts):
 source one is real collected data (554 records / 551 unique by hash,
 349 film records, 22 posts, 554 unified rows); source two is honestly zero
 templates with the documented attempt log; pipeline demo and calibration
@@ -41,7 +47,7 @@ data are synthetic and labelled as such.
 
 **Rights:** the repo contains no images. Film stills and memes are
 research-only and are not redistributed. The manifest
-(`01_data_acquisition/data/a7mos_manifest.csv`) carries original source URLs
+(`01_data_acquisition/a7mos_manifest.csv`) carries original source URLs
 and hashes only; whoever runs the download notebook fetches images from
 their original source and verifies them by hash. Code licence is the
 owner's pending decision; image rights stay research-only regardless.
@@ -51,9 +57,11 @@ owner's pending decision; image rights stay research-only regardless.
 - Same unified schema for every source; each source keeps its raw file plus
   a unified file with the exact 40-column header. Unknown fields stay empty.
 - Respect `robots.txt` and site terms; polite delays between requests;
-  on HTTP 429/403 wait 60s, retry once, then stop and report.
-  No bypass, no proxy, no origin switching.
-- Search rank is not reach; missing reach stays empty, never zero.
+  on HTTP 429 stop immediately, checkpoint, wait, resume after the
+  declared cooldown. No bypass, proxy, IP/session/UA rotation, or
+  origin switching.
+- Reach is not a requirement or a ranking signal (ADR-0008, Accepted);
+  search rank is not popularity; missing values stay empty, never zero.
 - Free tools only, no credit card, no paid keys.
 - Train/test split by template, never by meme.
 

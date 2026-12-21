@@ -1,5 +1,4 @@
-# images and run outputs are never tracked; data tables are
-**/data/images/
+# images and run outputs are never tracked; data tables beside notebooks are
 **/images/
 **/demo_images/
 output/
@@ -13,8 +12,8 @@ credentials*
 *secret*
 *.pem
 *.key
-**/data/**/*.jpg
-**/data/**/*.jpeg
-**/data/**/*.png
-**/data/**/*.gif
-**/data/**/*.webp
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
