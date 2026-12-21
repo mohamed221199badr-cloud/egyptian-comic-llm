@@ -1,0 +1,8 @@
+stage_run_id,pipeline_run_id,template_id,stage_name,attempt_no,status,idempotency_key,input_hash,output_ref,items_in,items_out,items_failed,retryable,next_retry_at,started_at,finished_at,error_code,error_message
+run_bfd744d24f_input,run_bfd744d24f,tpl_demo_0001,input,1,succeeded,3940626c6bb091cf,,,1,1,0,false,,2026-12-21T17:47:41.227977+00:00,2026-12-21T17:47:41.228002+00:00,,
+run_bfd744d24f_discovery,run_bfd744d24f,tpl_demo_0001,discovery,1,succeeded,4e8c67e73255bca7,,,6,6,0,false,,2026-12-21T17:47:41.232144+00:00,2026-12-21T17:47:41.232157+00:00,,
+run_bfd744d24f_matching,run_bfd744d24f,tpl_demo_0001,matching,1,succeeded,0e1f28b5dd3fdb58,,,6,6,0,false,,2026-12-21T17:47:41.332258+00:00,2026-12-21T17:47:41.332282+00:00,,
+run_bfd744d24f_storage,run_bfd744d24f,tpl_demo_0001,storage,1,succeeded,a0b9490d53b016be,,,5,5,0,false,,2026-12-21T17:47:41.342689+00:00,2026-12-21T17:47:41.342702+00:00,,
+run_bfd744d24f_ocr,run_bfd744d24f,tpl_demo_0001,ocr,1,succeeded,1bed16a028214a33,,,5,10,0,false,,2026-12-21T17:47:41.347087+00:00,2026-12-21T17:47:41.347100+00:00,,
+run_bfd744d24f_slots,run_bfd744d24f,tpl_demo_0001,slots,1,succeeded,4d88d029b08b3eab,,,10,3,0,false,,2026-12-21T17:47:41.356153+00:00,2026-12-21T17:47:41.356166+00:00,,
+run_bfd744d24f_enrichment,run_bfd744d24f,tpl_demo_0001,enrichment,1,succeeded,f25cbbd31dab109e,,,5,1,0,false,,2026-12-21T17:47:41.359433+00:00,2026-12-21T17:47:41.359445+00:00,,

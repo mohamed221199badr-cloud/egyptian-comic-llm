@@ -1,0 +1,2 @@
+pipeline_run_id,template_id,run_type,status,config_version,config_hash,candidate_pool_target,top_n,triggered_by,resume_from_stage,started_at,finished_at,error_code,error_message,created_at,updated_at
+run_bfd744d24f,tpl_demo_0001,full,succeeded,v1,b14a7f5b521f,50,10,human,,2026-12-21T17:47:41.360121+00:00,2026-12-21T17:47:41.360134+00:00,,,2026-12-21T17:47:41.360139+00:00,2026-12-21T17:47:41.360143+00:00

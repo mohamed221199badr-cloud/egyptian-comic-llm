@@ -1,0 +1,2 @@
+annotation_id,entity_type,entity_id,annotator_type,annotator_name,annotator_version,confidence,review_status,reviewer,notes,created_at
+ann_run_bfd744d24f,template,tpl_demo_0001,rule,meme_discovery_pipeline,v1,,pending,,"enrichment proposed, awaiting review",2026-12-21T17:47:41.358893+00:00

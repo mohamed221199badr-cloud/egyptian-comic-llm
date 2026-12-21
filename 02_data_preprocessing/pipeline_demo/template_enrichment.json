@@ -3,17 +3,18 @@
   "enrichment_status": "partial",
   "meme_example_count": 5,
   "meme_example_ids": [
-    "meme_eacc1969f33d",
     "meme_d1a6fa894661",
     "meme_14ade2c58107",
-    "meme_0362a50fcec6",
-    "meme_2b9eb49a69f3"
+    "meme_2b9eb49a69f3",
+    "meme_eacc1969f33d",
+    "meme_0362a50fcec6"
   ],
   "proposed_slot_ids": [
     "tpl_demo_0001_p1_s02",
-    "tpl_demo_0001_p1_s06"
+    "tpl_demo_0001_p1_s06",
+    "tpl_demo_0001_p2_s03"
   ],
-  "last_enriched_at": "2026-12-21T16:16:11.913238+00:00",
+  "last_enriched_at": "2026-12-21T17:47:41.358473+00:00",
   "rights_status": "research_only",
   "synthetic_demo": true
 }
