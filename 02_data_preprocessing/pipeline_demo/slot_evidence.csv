@@ -1,0 +1,11 @@
+slot_evidence_id,slot_id,template_id,meme_example_id,text_region_id,observed_value,caption_pattern_fragment,support_type,confidence,proposed_by,review_status,created_at
+sev_586ac28d9ac7,tpl_demo_0001_p1_s02,tpl_demo_0001,meme_eacc1969f33d,meme_eacc1969f33d_t01,صاحبي,يا {slot_2} أنا حذرتك من التأخير,exact,,alignment_rule,pending,2026-12-21T16:16:11.911161+00:00
+sev_03fcd6c7c3bf,tpl_demo_0001_p1_s02,tpl_demo_0001,meme_d1a6fa894661,meme_d1a6fa894661_t01,مدير,يا {slot_2} أنا حذرتك من التأخير,exact,,alignment_rule,pending,2026-12-21T16:16:11.911174+00:00
+sev_554c751fbc6d,tpl_demo_0001_p1_s02,tpl_demo_0001,meme_14ade2c58107,meme_14ade2c58107_t01,صاحبي,يا {slot_2} أنا حذرتك من التأخير,exact,,alignment_rule,pending,2026-12-21T16:16:11.911181+00:00
+sev_fee437a70343,tpl_demo_0001_p1_s02,tpl_demo_0001,meme_0362a50fcec6,meme_0362a50fcec6_t01,مدير,يا {slot_2} أنا حذرتك من التأخير,exact,,alignment_rule,pending,2026-12-21T16:16:11.911185+00:00
+sev_ad316201a459,tpl_demo_0001_p1_s02,tpl_demo_0001,meme_2b9eb49a69f3,meme_2b9eb49a69f3_t01,صاحبي,يا {slot_2} أنا حذرتك من التأخير,exact,,alignment_rule,pending,2026-12-21T16:16:11.911189+00:00
+sev_44106f664645,tpl_demo_0001_p1_s06,tpl_demo_0001,meme_eacc1969f33d,meme_eacc1969f33d_t01,التأخير,يا صاحبي أنا حذرتك من {slot_6},exact,,alignment_rule,pending,2026-12-21T16:16:11.911211+00:00
+sev_9141b2edf3b6,tpl_demo_0001_p1_s06,tpl_demo_0001,meme_d1a6fa894661,meme_d1a6fa894661_t01,المصاريف,يا صاحبي أنا حذرتك من {slot_6},exact,,alignment_rule,pending,2026-12-21T16:16:11.911215+00:00
+sev_1fee0dc9767f,tpl_demo_0001_p1_s06,tpl_demo_0001,meme_14ade2c58107,meme_14ade2c58107_t01,التأخير,يا صاحبي أنا حذرتك من {slot_6},exact,,alignment_rule,pending,2026-12-21T16:16:11.911219+00:00
+sev_72db3f9d4717,tpl_demo_0001_p1_s06,tpl_demo_0001,meme_0362a50fcec6,meme_0362a50fcec6_t01,المصاريف,يا صاحبي أنا حذرتك من {slot_6},exact,,alignment_rule,pending,2026-12-21T16:16:11.911224+00:00
+sev_dda1779494f1,tpl_demo_0001_p1_s06,tpl_demo_0001,meme_2b9eb49a69f3,meme_2b9eb49a69f3_t01,التأخير,يا صاحبي أنا حذرتك من {slot_6},exact,,alignment_rule,pending,2026-12-21T16:16:11.911228+00:00

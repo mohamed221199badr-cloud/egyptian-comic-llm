@@ -1,0 +1,13 @@
+{
+  "meme_candidates.csv": 6,
+  "meme_examples.csv": 5,
+  "meme_text_regions.csv": 10,
+  "slots_proposed.csv": 2,
+  "slot_evidence.csv": 10,
+  "match_status": {
+    "high_confidence": 5,
+    "rejected": 1
+  },
+  "synthetic_demo": true,
+  "note": "Synthetic offline demo only; no real memes, no network, demo images excluded."
+}
