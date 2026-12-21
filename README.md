@@ -22,11 +22,11 @@ short Arabic summary.
 
 ## Notebooks, in run order
 
-1. `00_schema/notebooks/01_schema_and_data_model.ipynb` — schema and data model; runs offline.
-2. `01_data_acquisition/notebooks/02_download_collected_images_and_clean.ipynb` — re-download previously collected images from their original source, verify by hash, then dedupe / quality / unified schema.
-3. `01_data_acquisition/notebooks/03_collect_dhliz_templates.ipynb` — second-source collection with a cooldown guard and strict stop rules.
-4. `02_data_preprocessing/notebooks/04_meme_discovery_pipeline.ipynb` — discovery → matching → text regions → slots → enrichment; offline synthetic demo included.
-5. `02_data_preprocessing/notebooks/05_calibration_and_evaluation.ipynb` — matching-threshold calibration and OCR error measurement.
+1. `00_schema/01_schema_and_data_model.ipynb` — schema and data model; runs offline.
+2. `01_data_acquisition/02_download_collected_images_and_clean.ipynb` — re-download previously collected images from their original source, verify by hash, then dedupe / quality / unified schema.
+3. `01_data_acquisition/03_collect_dhliz_templates.ipynb` — second-source collection with a cooldown guard and strict stop rules.
+4. `02_data_preprocessing/04_meme_discovery_pipeline.ipynb` — discovery → matching → text regions → slots → enrichment; offline synthetic demo included.
+5. `02_data_preprocessing/05_calibration_and_evaluation.ipynb` — matching-threshold calibration and OCR error measurement.
 
 Every notebook is saved with its outputs, so results are visible without
 running anything.
