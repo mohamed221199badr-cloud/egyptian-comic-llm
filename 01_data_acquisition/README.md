@@ -18,16 +18,16 @@ hash, never silently dropped.
   60s, retry once, then stop. A cooldown guard refuses to run before
   2026-12-22 18:00 Africa/Cairo (first attempt stopped after 429 twice).
 
-## Data (`data/`, tables only — no images)
+## Data (beside the notebooks, tables only — no images)
 
-- `data/a7mos_manifest.csv` — 554 records: original source URLs, hashes,
+- `a7mos_manifest.csv` — 554 records: original source URLs, hashes,
   dimensions, planned relative paths. This is how images are re-downloaded
   and verified; the images themselves are research-only and never uploaded.
-- `data/a7mos/` — real collected tables: 554 records / 551 unique by hash,
+- `a7mos/` — real collected tables: 554 records / 551 unique by hash,
   349 film records (347 unique), 22 posts, 554 unified rows, 3 exact
   duplicates documented, 41 small images flagged for review. Categories
   are title/label-based, not visually verified yet.
-- `data/dhliz/` — honestly zero templates: empty raw + unified tables and
+- `dhliz/` — honestly zero templates: empty raw + unified tables and
   the collection log of the stopped attempt (HTTP 429 twice, 2026-12-21).
   One retry after a long cooldown; route pending owner's decision.
 
