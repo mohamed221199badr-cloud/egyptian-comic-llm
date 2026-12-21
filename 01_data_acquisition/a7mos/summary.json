@@ -1,0 +1,27 @@
+{
+  "source": "https://a7moss.blogspot.com/?m=1",
+  "original_image_records": 663,
+  "removed_categories": [
+    "unknown_single",
+    "vector_stickmen"
+  ],
+  "removed_records": 109,
+  "image_records": 554,
+  "unique_images": 551,
+  "images_by_category": {
+    "film": 349,
+    "play": 33,
+    "ads_programs": 55,
+    "other_memes": 98,
+    "foreign": 19
+  },
+  "unique_by_category": {
+    "ads_programs": 55,
+    "film": 347,
+    "foreign": 19,
+    "other_memes": 98,
+    "play": 32
+  },
+  "total_bytes": 41853690,
+  "note": "Vector/stickmen and unknown-single categories removed at Mohamed request on 2026-12-21; removed files moved to recoverable trash."
+}
