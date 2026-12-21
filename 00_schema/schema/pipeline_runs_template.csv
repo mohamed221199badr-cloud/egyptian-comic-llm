@@ -1,0 +1,1 @@
+pipeline_run_id,template_id,run_type,status,config_version,config_hash,candidate_pool_target,top_n,triggered_by,resume_from_stage,started_at,finished_at,error_code,error_message,created_at,updated_at

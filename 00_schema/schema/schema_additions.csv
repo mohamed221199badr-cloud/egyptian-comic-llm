@@ -1,0 +1,146 @@
+entity,field,type,required_mvp,allowed_values_or_source,description_ar
+meme_candidates,candidate_id,string,1,cand_000001,معرف ثابت لمرشح مكتشف
+meme_candidates,template_id,string,1,foreign key,القالب المرجعي الذي بحثنا عنه
+meme_candidates,pipeline_run_id,string,1,foreign key,تشغيل الخط الذي اكتشف المرشح
+meme_candidates,discovery_method,enum,1,reverse_image|keyword|platform_search|manual,طريقة اكتشاف المرشح
+meme_candidates,query_text,string,0,text or empty,نص الاستعلام إن كان البحث نصيا
+meme_candidates,search_rank,integer,0,>=1 or empty,ترتيب النتيجة في البحث ولا يعني الشعبية
+meme_candidates,platform,string,1,text,منصة أو موقع النتيجة
+meme_candidates,post_url,string,0,url or empty,رابط المنشور الأصلي
+meme_candidates,image_url,string,1,url,رابط صورة المرشح
+meme_candidates,local_path,string,0,path or empty,مسار الصورة المحلي بعد التنزيل
+meme_candidates,download_status,enum,1,pending|downloaded|failed|skipped_duplicate,حالة تنزيل صورة المرشح
+meme_candidates,width,integer,0,>=1 or empty,عرض الصورة بالبكسل
+meme_candidates,height,integer,0,>=1 or empty,ارتفاع الصورة بالبكسل
+meme_candidates,bytes,integer,0,>=0 or empty,حجم ملف الصورة
+meme_candidates,sha256,string,0,hex or empty,بصمة الملف الدقيقة
+meme_candidates,dhash64,string,0,64 bits or empty,بصمة تشابه بصرية
+meme_candidates,phash64,string,0,64 bits or empty,بصمة إدراكية
+meme_candidates,views,integer,0,>=0 or empty,المشاهدات كما ظهرت وفارغ إن لم تظهر
+meme_candidates,likes,integer,0,>=0 or empty,الإعجاب كما ظهر وفارغ إن لم يظهر
+meme_candidates,shares,integer,0,>=0 or empty,المشاركات كما ظهرت وفارغ إن لم تظهر
+meme_candidates,comments,integer,0,>=0 or empty,التعليقات كما ظهرت وفارغ إن لم تظهر
+meme_candidates,reach_collected_at,datetime,0,ISO 8601 or empty,وقت قراءة أرقام الانتشار
+meme_candidates,reach_score,number,0,>=0 or empty,درجة انتشار مركبة داخل المنصة
+meme_candidates,embedding_cosine,number,0,-1..1 or empty,تشابه البصمة الدلالية مع القالب
+meme_candidates,phash_hamming,integer,0,0..64 or empty,مسافة البصمة الإدراكية
+meme_candidates,dhash_hamming,integer,0,0..64 or empty,مسافة بصمة التشابه
+meme_candidates,keypoint_matches,integer,0,>=0 or empty,عدد تطابقات النقاط المحلية
+meme_candidates,keypoint_inliers,integer,0,>=0 or empty,التطابقات الصامدة بعد التحقق الهندسي
+meme_candidates,inlier_ratio,number,0,0..1 or empty,نسبة الصامدة إلى كل التطابقات
+meme_candidates,ssim_score,number,0,-1..1 or empty,تشابه بنيوي بعد المحاذاة إن أمكن
+meme_candidates,aspect_ratio_diff,number,0,>=0 or empty,فرق نسبة العرض إلى الارتفاع
+meme_candidates,panel_match_score,number,0,0..1 or empty,درجة مطابقة اللوحات
+meme_candidates,match_score,number,0,0..1 or empty,درجة مطابقة مركبة موثقة النسخة
+meme_candidates,match_status,enum,1,discovered|downloaded|high_confidence|medium_review|rejected|duplicate|failed,حكم المطابقة على المرشح
+meme_candidates,match_decided_by,string,0,rule/model/human or empty,من أو ما قرر حكم المطابقة
+meme_candidates,duplicate_of_candidate_id,string,0,foreign key or empty,المرشح الأصلي إن كان هذا مكررا
+meme_candidates,selected_top10,boolean,1,true|false,هل اختير ضمن أعلى عشرة مطابقين
+meme_candidates,discovered_at,datetime,1,ISO 8601,وقت اكتشاف المرشح
+meme_candidates,updated_at,datetime,1,ISO 8601,وقت آخر تحديث
+meme_candidates,error_code,string,0,text or empty,رمز الخطأ إن فشلت معالجة
+meme_candidates,notes,string,0,text or empty,ملاحظات
+meme_examples,meme_example_id,string,1,meme_000001,معرف ثابت لميم منشور مطابق
+meme_examples,template_id,string,1,foreign key,القالب الذي ينتمي إليه الميم
+meme_examples,candidate_id,string,1,foreign key,المرشح الذي جاء منه الميم
+meme_examples,platform,string,1,text,منصة النشر
+meme_examples,post_url,string,0,url or empty,رابط المنشور الأصلي
+meme_examples,image_url,string,1,url,رابط الصورة الأصلي
+meme_examples,local_path,string,1,path,مسار الصورة المحلي
+meme_examples,sha256,string,1,hex,بصمة الملف الدقيقة
+meme_examples,dhash64,string,0,64 bits or empty,بصمة تشابه بصرية
+meme_examples,phash64,string,0,64 bits or empty,بصمة إدراكية
+meme_examples,width,integer,0,>=1 or empty,عرض الصورة
+meme_examples,height,integer,0,>=1 or empty,ارتفاع الصورة
+meme_examples,bytes,integer,0,>=0 or empty,حجم الملف
+meme_examples,match_status,enum,1,high_confidence|medium_review,حالة قبول المطابقة
+meme_examples,match_score,number,0,0..1 or empty,درجة المطابقة المركبة
+meme_examples,accepted_by,string,1,rule/model/human,من قبل الميم
+meme_examples,views,integer,0,>=0 or empty,المشاهدات الخام
+meme_examples,likes,integer,0,>=0 or empty,الإعجاب الخام
+meme_examples,shares,integer,0,>=0 or empty,المشاركات الخام
+meme_examples,comments,integer,0,>=0 or empty,التعليقات الخام
+meme_examples,reach_score,number,0,>=0 or empty,درجة الانتشار المركبة
+meme_examples,reach_rank,integer,0,>=1 or empty,ترتيبه بالانتشار بين مطابقين قالبه
+meme_examples,collected_at,datetime,1,ISO 8601,وقت الجمع
+meme_examples,rights_status,enum,1,research_only|permission_granted|public_domain|open_license|unknown,حالة حقوق الصورة
+meme_examples,ocr_status,enum,1,pending|done|failed|no_text,حالة استخراج النص
+meme_examples,created_at,datetime,1,ISO 8601,وقت إنشاء السجل
+meme_examples,updated_at,datetime,1,ISO 8601,وقت آخر تحديث
+meme_examples,notes,string,0,text or empty,ملاحظات
+meme_text_regions,text_region_id,string,1,meme_000001_t01,معرف ثابت لمنطقة نص
+meme_text_regions,meme_example_id,string,1,foreign key,الميم الذي يحتوي النص
+meme_text_regions,template_id,string,1,foreign key,قالب الميم لتسهيل التجميع
+meme_text_regions,panel_index,integer,0,>=1 or empty,رقم اللوحة إن عرف
+meme_text_regions,reading_order,integer,1,>=1,ترتيب قراءة المنطقة
+meme_text_regions,text_raw,string,1,text,النص كما استخرج
+meme_text_regions,text_clean,string,0,text or empty,النص بعد التنظيف
+meme_text_regions,bbox_x_min,number,0,0..1 or empty,بداية المنطقة أفقيا نسبيا
+meme_text_regions,bbox_y_min,number,0,0..1 or empty,بداية المنطقة رأسيا نسبيا
+meme_text_regions,bbox_x_max,number,0,0..1 or empty,نهاية المنطقة أفقيا نسبيا
+meme_text_regions,bbox_y_max,number,0,0..1 or empty,نهاية المنطقة رأسيا نسبيا
+meme_text_regions,text_type,enum,1,speech|thought|narration|sound_effect|caption_overlay|dialogue_in_scene|watermark|page_name|other,نوع النص
+meme_text_regions,speaker_role,string,0,role or empty,دور القائل إن عرف
+meme_text_regions,speaker_character,string,0,name or empty,اسم الشخصية القائلة إن عرف
+meme_text_regions,speaker_confidence,number,0,0..1 or empty,ثقة نسبة النص لقائله
+meme_text_regions,dialect,enum,0,egyptian|msa|mixed|other|unknown,لهجة النص
+meme_text_regions,extractor,string,1,tool/model name,أداة الاستخراج
+meme_text_regions,extractor_version,string,0,version or empty,نسخة الأداة
+meme_text_regions,ocr_confidence,number,0,0..1 or empty,ثقة قراءة النص
+meme_text_regions,review_status,enum,1,pending|approved|rejected|needs_revision,حالة المراجعة
+meme_text_regions,created_at,datetime,1,ISO 8601,وقت الإنشاء
+meme_text_regions,updated_at,datetime,1,ISO 8601,وقت آخر تحديث
+meme_text_regions,notes,string,0,text or empty,ملاحظات
+slot_evidence,slot_evidence_id,string,1,sev_000001,معرف ثابت لدليل خانة
+slot_evidence,slot_id,string,1,foreign key,الخانة المدعومة
+slot_evidence,template_id,string,1,foreign key,قالب الخانة
+slot_evidence,meme_example_id,string,1,foreign key,الميم الداعم
+slot_evidence,text_region_id,string,0,foreign key or empty,منطقة النص الداعمة إن وجدت
+slot_evidence,observed_value,string,1,text,قيمة الخانة كما ظهرت في الميم
+slot_evidence,caption_pattern_fragment,string,0,text or empty,جزء نمط الجملة حول القيمة
+slot_evidence,support_type,enum,1,exact|paraphrase|inferred,قوة الدليل
+slot_evidence,confidence,number,0,0..1 or empty,ثقة الربط
+slot_evidence,proposed_by,string,1,rule/model/human,من اقترح الربط
+slot_evidence,review_status,enum,1,pending|approved|rejected|needs_revision,حالة المراجعة
+slot_evidence,created_at,datetime,1,ISO 8601,وقت الإنشاء
+pipeline_runs,pipeline_run_id,string,1,run_000001,معرف ثابت لتشغيل الخط
+pipeline_runs,template_id,string,1,foreign key,القالب المستهدف
+pipeline_runs,run_type,enum,1,discovery|matching|ocr|slots|enrichment|full,نوع التشغيل
+pipeline_runs,status,enum,1,queued|running|paused_rate_limited|failed|completed|cancelled,حالة التشغيل
+pipeline_runs,config_version,string,1,version,نسخة إعدادات الخط والعتبات
+pipeline_runs,config_hash,string,1,hex,بصمة الإعدادات لمنع الخلط
+pipeline_runs,candidate_pool_target,integer,1,>=1,حجم مجموعة المرشحين المستهدف
+pipeline_runs,top_n,integer,1,>=1,عدد الميمز المختارة بعد المطابقة
+pipeline_runs,triggered_by,string,1,human/schedule,من بدأ التشغيل
+pipeline_runs,resume_from_stage,string,0,stage name or empty,المرحلة التي يستأنف منها
+pipeline_runs,started_at,datetime,0,ISO 8601 or empty,وقت البدء
+pipeline_runs,finished_at,datetime,0,ISO 8601 or empty,وقت الانتهاء
+pipeline_runs,error_code,string,0,text or empty,رمز الخطأ
+pipeline_runs,error_message,string,0,text or empty,رسالة الخطأ
+pipeline_runs,created_at,datetime,1,ISO 8601,وقت الإنشاء
+pipeline_runs,updated_at,datetime,1,ISO 8601,وقت آخر تحديث
+pipeline_stage_runs,stage_run_id,string,1,run_000001_s01_a01,معرف ثابت لمحاولة مرحلة
+pipeline_stage_runs,pipeline_run_id,string,1,foreign key,التشغيل الأب
+pipeline_stage_runs,template_id,string,1,foreign key,القالب المستهدف
+pipeline_stage_runs,stage_name,enum,1,input|discovery|download|matching|storage|ocr|slots|enrichment,اسم المرحلة
+pipeline_stage_runs,attempt_no,integer,1,>=1,رقم المحاولة
+pipeline_stage_runs,status,enum,1,queued|running|succeeded|failed|skipped|paused_rate_limited,حالة المرحلة
+pipeline_stage_runs,idempotency_key,string,1,hash,مفتاح منع تكرار نفس العمل
+pipeline_stage_runs,input_hash,string,0,hex or empty,بصمة مدخلات المرحلة
+pipeline_stage_runs,output_ref,string,0,path/id or empty,مرجع مخرجات المرحلة
+pipeline_stage_runs,items_in,integer,1,>=0,عدد العناصر الداخلة
+pipeline_stage_runs,items_out,integer,1,>=0,عدد العناصر الخارجة
+pipeline_stage_runs,items_failed,integer,1,>=0,عدد العناصر الفاشلة
+pipeline_stage_runs,retryable,boolean,1,true|false,هل الفشل قابل لإعادة المحاولة
+pipeline_stage_runs,next_retry_at,datetime,0,ISO 8601 or empty,أقرب وقت إعادة مسموح
+pipeline_stage_runs,started_at,datetime,0,ISO 8601 or empty,وقت البدء
+pipeline_stage_runs,finished_at,datetime,0,ISO 8601 or empty,وقت الانتهاء
+pipeline_stage_runs,error_code,string,0,text or empty,رمز الخطأ
+pipeline_stage_runs,error_message,string,0,text or empty,رسالة الخطأ
+templates,enrichment_status,enum,0,not_started|partial|enriched|needs_review,حالة إغناء القالب بالميمز والخانات
+templates,meme_example_count,integer,0,>=0,عدد الميمز المطابقة المعتمدة
+templates,last_enriched_at,datetime,0,ISO 8601 or empty,آخر وقت إغناء
+caption_examples,meme_example_id,string,0,foreign key or empty,الميم المنشور مصدر التعليق إن وجد
+slots,evidence_count,integer,0,>=0,عدد الميمز الداعمة للخانة
+slots,extraction_confidence,number,0,0..1 or empty,ثقة استخراج الخانة
+slots,review_status,enum,0,pending|approved|rejected|needs_revision,حالة مراجعة الخانة

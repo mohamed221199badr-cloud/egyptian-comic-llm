@@ -1,0 +1,1 @@
+stage_run_id,pipeline_run_id,template_id,stage_name,attempt_no,status,idempotency_key,input_hash,output_ref,items_in,items_out,items_failed,retryable,next_retry_at,started_at,finished_at,error_code,error_message

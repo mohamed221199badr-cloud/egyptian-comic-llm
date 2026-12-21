@@ -1,0 +1,92 @@
+﻿entity,field,type,required_mvp,allowed_values_or_source,description_ar
+templates,template_id,string,1,tpl_0001,معرف ثابت للقالب الفريد
+templates,source_name,string,1,a7mos,اسم مصدر جمع الصورة
+templates,source_post_title,string,1,text,عنوان منشور المصدر
+templates,source_post_url,string,1,url,رابط منشور المصدر
+templates,source_image_url,string,1,url,رابط الصورة الأصلي
+templates,local_path,string,1,path,مسار الصورة المحلي
+templates,initial_category,enum,1,film|play|ads_programs|foreign|other_memes,التصنيف الأولي من عنوان المنشور
+templates,visual_category,enum,1,film|series|play|tv_program|advertisement|foreign_film|other_meme|unknown,التصنيف بعد فحص الصورة
+templates,source_type,enum,1,film|series|play|tv_program|advertisement|social_media|unknown,نوع العمل الذي جاءت منه الصورة
+templates,work_title,string,0,text or empty,اسم الفيلم أو المسلسل أو المسرحية إن عرف
+templates,actors,array[string],0,names,أسماء الممثلين الظاهرين إن عرفت
+templates,characters,array[string],0,names/roles,الشخصيات أو أدوارها داخل المشهد
+templates,panel_count,integer,1,>=1,عدد لوحات القالب
+templates,layout_type,enum,1,single|vertical|horizontal|grid|mixed,شكل ترتيب اللوحات
+templates,scene_description_ar,string,1,Arabic text,وصف بصري دقيق للمشهد بالعربية
+templates,setting,string,0,text,مكان المشهد وسياقه
+templates,reaction,enum,1,controlled list,رد الفعل الرئيسي
+templates,primary_emotion,enum,1,controlled list,المشاعر الرئيسية
+templates,secondary_emotions,array[enum],0,controlled list,مشاعر إضافية
+templates,humor_mechanism,enum,1,controlled list,آلية صناعة الفكاهة
+templates,dialogue_structure,enum,1,controlled list,بنية الحوار أو تسلسل النكتة
+templates,setup_summary_ar,string,0,Arabic text,ملخص بداية النكتة
+templates,punchline_summary_ar,string,0,Arabic text,ملخص نقطة التحول أو الضحك
+templates,suitable_situation_types,array[string],1,tags,أنواع المواقف المناسبة
+templates,unsuitable_situation_types,array[string],1,tags,أنواع المواقف غير المناسبة
+templates,topics,array[string],0,tags,موضوعات يناسبها القالب
+templates,relationships,array[string],0,tags,العلاقات الاجتماعية المناسبة
+templates,cultural_references,array[string],0,tags,مراجع ثقافية مصرية أو سينمائية
+templates,intensity,integer,1,1..5,شدة رد الفعل
+templates,offensiveness_risk,enum,1,low|medium|high,خطر الإساءة أو الحساسية
+templates,text_present,boolean,1,true|false,هل توجد كتابة داخل الصورة
+templates,watermark_present,boolean,1,true|false,هل توجد علامة قناة أو مصدر
+templates,usable_as_template,boolean,1,true|false,هل يصلح قالبًا قابلًا لإعادة الاستخدام
+templates,quality_status,enum,1,keep|review|reject,حالة جودة الصورة والتنظيف
+templates,quality_flags,array[string],0,tags,علامات مثل صغر الحجم أو ضعف الجودة
+templates,near_duplicate_cluster,string,0,cluster id,مجموعة الصور القريبة بصريًا
+templates,rights_status,enum,1,research_only|permission_granted|public_domain|open_license|unknown,حالة حقوق الصورة
+templates,split,enum,1,train|validation|test|unassigned,تقسيم البيانات حسب القالب
+templates,created_at,datetime,1,ISO 8601,وقت إنشاء السجل
+templates,updated_at,datetime,1,ISO 8601,وقت آخر تحديث
+panels,panel_id,string,1,tpl_0001_p01,معرف ثابت للوحة
+panels,template_id,string,1,foreign key,القالب الذي تنتمي إليه اللوحة
+panels,panel_index,integer,1,>=1,ترتيب اللوحة
+panels,panel_role,enum,1,setup|escalation|punchline|reaction|context|closing,دور اللوحة في النكتة
+panels,characters_present,array[string],0,names/roles,الشخصيات الظاهرة
+panels,speaker_role,string,0,role or empty,من يتكلم في هذه اللوحة
+panels,facial_expression,string,1,text,تعبير الوجه
+panels,body_language,string,0,text,حركة الجسم والإيماءات
+panels,caption_position,enum,1,top|bottom|left|right|speech_bubble|none|multiple,مكان كتابة التعليق
+panels,caption_max_chars,integer,0,>=0,أقصى طول عملي للتعليق
+panels,bbox,object,0,"x_min,y_min,x_max,y_max normalized",موضع اللوحة داخل الصورة
+slots,slot_id,string,1,tpl_0001_s01,معرف ثابت للخانة
+slots,template_id,string,1,foreign key,القالب الذي تنتمي إليه الخانة
+slots,panel_index,integer,0,>=1,اللوحة التي تظهر فيها الخانة
+slots,slot_name,string,1,person|topic|amount,اسم الخانة داخل نمط التعليق
+slots,slot_type,enum,1,person|profession|relationship|place|object|amount|team|organization|action|event|time|food|subject|other,نوع العنصر القابل للتغيير
+slots,required,boolean,1,true|false,هل الخانة إلزامية
+slots,constraints,object,0,"gender,number,person,register",قيود لغوية ودلالية
+slots,example_values,array[string],0,examples,أمثلة قيم صالحة
+slots,caption_pattern_ar,string,1,Arabic pattern,نمط الجملة مع اسم الخانة بين قوسين
+caption_examples,caption_example_id,string,1,cap_000001,معرف مثال التعليق
+caption_examples,template_id,string,1,foreign key,القالب المستخدم
+caption_examples,situation_ar,string,1,Arabic text,الموقف الذي كتب له التعليق
+caption_examples,panel_captions,array[object],1,"panel_index,text",التعليق مقسمًا على اللوحات
+caption_examples,slot_values,object,0,slot_name:value,القيم المستخدمة في الخانات
+caption_examples,dialect,enum,1,egyptian|msa|mixed|other,لهجة التعليق
+caption_examples,source_type,enum,1,original|human|teacher_model|student_model,مصدر التعليق
+caption_examples,quality_score,number,0,0..5,تقييم جودة التعليق
+caption_examples,humor_score,number,0,0..5,تقييم الفكاهة بشريًا
+caption_examples,appropriateness_score,number,0,0..5,تقييم مناسبة القالب للموقف
+training_examples,training_example_id,string,1,train_000001,معرف مثال التدريب
+training_examples,task_type,enum,1,retrieval|reranking|caption_rewrite|slot_filling,نوع مهمة التدريب
+training_examples,input_situation_ar,string,1,Arabic text,الموقف أو الخبر المدخل
+training_examples,positive_template_id,string,1,foreign key,القالب الصحيح
+training_examples,hard_negative_template_ids,array[string],0,foreign keys,قوالب قريبة لكنها غير مناسبة
+training_examples,candidate_scores,array[object],0,"template_id,score,reason",درجات ترتيب المرشحين
+training_examples,target_panel_captions,array[object],0,"panel_index,text",التعليق المستهدف مقسمًا على اللوحات
+training_examples,teacher_model,string,0,model name/version,النموذج المعلم إن وجد
+training_examples,label_source,enum,1,human|teacher_model|mixed,مصدر التسمية
+training_examples,split,enum,1,train|validation|test,تقسيم مثال التدريب
+annotations,annotation_id,string,1,ann_000001,معرف عملية التصنيف
+annotations,entity_type,enum,1,template|panel|slot|caption_example|training_example,نوع العنصر المصنف
+annotations,entity_id,string,1,foreign key,معرف العنصر المصنف
+annotations,annotator_type,enum,1,human|model|rule,نوع المصنف
+annotations,annotator_name,string,1,name/model,اسم الإنسان أو النموذج أو القاعدة
+annotations,annotator_version,string,0,version,إصدار النموذج أو القاعدة
+annotations,confidence,number,0,0..1,ثقة التصنيف
+annotations,review_status,enum,1,pending|approved|rejected|needs_revision,حالة المراجعة
+annotations,reviewer,string,0,name,اسم المراجع
+annotations,notes,string,0,text,ملاحظات التصنيف
+annotations,created_at,datetime,1,ISO 8601,وقت التصنيف
