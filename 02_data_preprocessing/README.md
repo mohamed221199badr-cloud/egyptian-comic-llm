@@ -24,10 +24,18 @@ before slot design, reach dropped as a ranking signal.
 ## Data (beside the notebooks, synthetic — labelled as such)
 
 - `pipeline_demo/` — demo outputs: 6 candidates, 5 stored examples,
-  10 text regions, 2 proposed slots, 10 evidence rows, enrichment + summary.
+  10 text regions, 3 proposed slots, 15 evidence rows, enrichment + summary.
   The unrelated image is rejected despite the highest demo reach value
   (reach is never a ranking signal, ADR-0008).
 - `calibration/` — 5 thresholds, 10 example pairs, 2 OCR CER examples.
+
+**Real mode is unverified until it has run once:** the web-search
+discovery adapter raises by design and the OCR adapter returns no
+regions, so real memes would get `ocr_status=pending` and zero text
+regions today. Only the synthetic demo has run. Selection ranks by
+match confidence, text quality, diversity and image quality; reach is
+optional metadata only (ADR-0008), and `medium_review` needs an
+explicit `manual_override.csv` decision before promotion.
 
 Inputs: unified template tables from `01_data_acquisition/`.
 Outputs: matched meme examples, text regions, slot evidence, enrichment —
