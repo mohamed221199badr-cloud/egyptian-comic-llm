@@ -10,8 +10,9 @@ write into it.
   annotation pipeline and vision-teacher prompt.
 - `01_schema_and_data_model.ipynb` — validates the schema
   offline; saved with outputs (40-column unified header OK).
-- `data/` — generated summary only (`schema_summary.csv/.json`);
-  full definitions stay in `schema/`, not duplicated.
+- `schema_summary.csv` / `schema_summary.json` — generated summary,
+  beside the notebook; full definitions stay in `schema/` (definitions,
+  not data, so they keep their own folder), not duplicated.
 
 Rule: any new source keeps its raw file beside a unified file with the
 exact 40-column header; unknown fields stay empty, never invented.
