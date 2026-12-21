@@ -13,10 +13,17 @@ hash, never silently dropped.
   sheets (local only), unified emission. `DOWNLOAD=False` by default:
   no network until explicitly enabled. Saved with outputs.
 - `03_collect_dhliz_templates.ipynb` — second-source collection
-  with rules encoded in the notebook: robots.txt first, the disallowed
-  edit path is never requested, 30s between pages, on HTTP 429/403 wait
-  60s, retry once, then stop. A cooldown guard refuses to run before
-  2026-12-22 18:00 Africa/Cairo (first attempt stopped after 429 twice).
+  with rules encoded in the notebook: robots.txt first, parsed with a
+  real parser (a blanket `Disallow: /` blocks), the disallowed edit
+  path is never requested, a rate limiter keeps at least 30s between
+  requests and honours `Crawl-delay`, honest User-Agent, on HTTP
+  429/403 wait 60s, retry once, then stop and persist a 24h cooldown.
+  Collection is off by default (`ENABLE_COLLECTION=False`); it starts
+  only by explicit owner decision after the agreed cooldown (first
+  attempt stopped after 429 twice, 2026-12-21).
+- `dhliz_schema_collector/` — owner's Colab collector notebook with
+  the tables it produced: 554 templates / 554 panels, validation
+  report, remaining tables header-only. Images stay off-repo.
 
 ## Data (beside the notebooks, tables only — no images)
 
