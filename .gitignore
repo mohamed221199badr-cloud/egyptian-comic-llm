@@ -1,0 +1,12 @@
+data/images/
+output/
+outputs/
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.env
+credentials*
+*secret*
+*.pem
+*.key
