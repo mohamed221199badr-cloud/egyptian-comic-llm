@@ -1,7 +1,8 @@
 numpy>=1.26
 Pillow>=10.0
-pandas>=2.0
-requests>=2.31
-# optional, only if you enable those stages:
-# opencv-python-headless>=4.8   # ORB/SIFT keypoint matching
-# pytesseract>=0.3.10           # Arabic OCR adapter (needs tesseract-ara system package)
+opencv-python-headless>=4.8
+pytesseract>=0.3.10
+# pytesseract also needs the tesseract-ara system package for Arabic OCR.
+# The dhliz_schema_collector notebook (01_data_acquisition/) additionally
+# uses requests, beautifulsoup4 and pandas in Colab; the numbered
+# notebooks 01-05 do not import them.

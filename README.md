@@ -29,7 +29,8 @@ Arabic summary.
 
 1. `00_schema/01_schema_and_data_model.ipynb` — schema and data model; runs offline.
 2. `01_data_acquisition/02_download_collected_images_and_clean.ipynb` — re-download previously collected images from their original source, verify by hash, then dedupe / quality / unified schema.
-3. `01_data_acquisition/03_collect_dhliz_templates.ipynb` — second-source collection with a cooldown guard and strict stop rules.
+3. `01_data_acquisition/03_collect_dhliz_templates.ipynb` — second-source collection, off by default behind an explicit-enable
+   cooldown guard, real robots parsing, rate limiting, strict stop rules.
 4. `02_data_preprocessing/04_meme_discovery_pipeline.ipynb` — discovery → matching → text regions → slots → enrichment; offline synthetic demo included.
 5. `02_data_preprocessing/05_calibration_and_evaluation.ipynb` — matching-threshold calibration and OCR error measurement.
 
@@ -49,8 +50,11 @@ data are synthetic and labelled as such.
 research-only and are not redistributed. The manifest
 (`01_data_acquisition/a7mos_manifest.csv`) carries original source URLs
 and hashes only; whoever runs the download notebook fetches images from
-their original source and verifies them by hash. Code licence is the
-owner's pending decision; image rights stay research-only regardless.
+their original source and verifies them by hash. There is no LICENSE
+file yet, so the public repo is all-rights-reserved by default; the
+code licence is the owner's pending decision (options in
+`docs/LICENCE_OPTIONS.md`) and must be decided before portfolio use.
+Image rights stay research-only regardless of the code licence.
 
 ## Rules
 
@@ -73,6 +77,12 @@ owner's pending decision; image rights stay research-only regardless.
   2026-12-21; one retry after a long cooldown, route pending owner's decision.
 - Pipeline design approved 2026-12-21; demo is synthetic, no real discovery
   run yet. No training yet.
+- **Real mode is unverified until it has run once.** The web-search
+  discovery adapter raises by design until a source is approved and
+  implemented, and the OCR adapter returns no regions until an engine is
+  chosen and calibrated — so a real run today would store every meme
+  with `ocr_status=pending` and zero text regions. Only the offline
+  synthetic demo has actually run.
 
 ## ملخص عربي قصير
 
