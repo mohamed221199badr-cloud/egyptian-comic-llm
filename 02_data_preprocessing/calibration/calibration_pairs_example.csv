@@ -1,0 +1,11 @@
+match_score,manual_label,data_type
+0.99,1,synthetic_example
+0.95,1,synthetic_example
+0.91,1,synthetic_example
+0.88,1,synthetic_example
+0.84,0,synthetic_example
+0.8,1,synthetic_example
+0.76,0,synthetic_example
+0.7,0,synthetic_example
+0.62,0,synthetic_example
+0.4,0,synthetic_example

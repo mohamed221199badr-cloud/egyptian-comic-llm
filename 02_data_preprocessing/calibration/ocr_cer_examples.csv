@@ -1,0 +1,3 @@
+reference_text,hypothesis_text,cer,data_type
+يا صاحبي أنا حذرتك,يا صاحبي انا حذرتك,0.056,synthetic_example
+خمس دقايق بس,خمس دقائق بس,0.083,synthetic_example
