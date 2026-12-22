@@ -1,0 +1,14 @@
+count,value
+rows_in_label_pairs,178
+rows_in_labels_visual,178
+match,17
+non_match,156
+unsure,3
+unlabelled,2
+evaluated_pairs,173
+evaluated_positives,17
+evaluated_negatives,156
+unique_templates_evaluated,165
+unique_memes_evaluated,166
+unique_templates_positive,17
+unique_memes_positive,15

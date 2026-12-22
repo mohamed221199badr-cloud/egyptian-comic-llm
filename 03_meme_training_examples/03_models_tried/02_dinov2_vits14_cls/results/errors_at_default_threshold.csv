@@ -1,0 +1,4 @@
+pair_id,template_id,meme_id,band,label,cosine,outcome_default
+p075,tpl_a7mos_235,2023-03-03_11-05-24_UTC.jpg,B_dhash3-8,match,0.80431056,FN
+p007,tpl_a7mos_78,37337a97173e5311b85aa1bc97f213e9.jpg,A_dhash0-2,match,0.8394064,FN
+p019,tpl_a7mos_147,2021-04-15_14-44-45_UTC.jpg,A_dhash0-2,match,0.8468077,FN

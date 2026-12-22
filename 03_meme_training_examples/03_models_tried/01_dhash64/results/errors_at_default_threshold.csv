@@ -1,0 +1,10 @@
+pair_id,template_id,meme_id,band,label,dhash_min_variant,outcome_default
+p005,tpl_a7mos_332,2022-05-10_20-14-33_UTC.jpg,A_dhash0-2,non_match,1,FP
+p000,tpl_a7mos_374,465902956_555603910504030_474240221160921413_n.jpg,A_dhash0-2,non_match,2,FP
+p001,tpl_0100,464704749_550939677637120_2403012064436008675_n.jpg,A_dhash0-2,non_match,2,FP
+p004,tpl_a7mos_368,2022-06-10_16-18-04_UTC.jpg,A_dhash0-2,non_match,2,FP
+p008,tpl_0844,2019-11-28_18-01-31_UTC.jpg,A_dhash0-2,non_match,2,FP
+p012,tpl_0522,2020-09-07_23-42-31_UTC.jpg,A_dhash0-2,non_match,2,FP
+p023,tpl_0172,198943705_227868928877579_3037649449584892934_n.jpg,A_dhash0-2,non_match,2,FP
+p025,tpl_0751,464704749_550939677637120_2403012064436008675_n.jpg,A_dhash0-2,non_match,2,FP
+p075,tpl_a7mos_235,2023-03-03_11-05-24_UTC.jpg,B_dhash3-8,match,6,FN

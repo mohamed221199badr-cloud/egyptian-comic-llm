@@ -1,0 +1,15 @@
+{
+  "memes": 71413,
+  "templates": 1517,
+  "pairs_scored": 108333521,
+  "high_cosine": 148,
+  "band": 760,
+  "band_confirmed": 245,
+  "accepted": 393,
+  "templates_covered": 154,
+  "distinct_memes": 360,
+  "rejected_near_misses": 515,
+  "score_seconds": 48.6,
+  "patch_mode": "auto",
+  "embedding_mode": "auto"
+}

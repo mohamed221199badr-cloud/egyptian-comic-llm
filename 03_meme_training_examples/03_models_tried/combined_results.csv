@@ -1,0 +1,6 @@
+model,rule,samples_evaluated,positives,negatives,TP,FP,FN,TN,precision,recall,f1,note
+dhash64 (min-variant),distance <= 2,173,17,156,16,8,1,148,0.667,0.941,0.78,retrieval fingerprint; many false accepts
+dhash64 (full-image),distance <= 5,173,17,156,16,2,1,154,0.889,0.941,0.914,better dhash classifier on this set
+DINOv2 ViT-S/14 CLS embedding,cosine >= 0.85,173,17,156,14,0,3,156,1.0,0.824,0.903,misses 3 positives in the 0.75-0.85 band; best-F1 plateau F1=1.000 for thresholds >0.537 to <=0.804
+DINOv2 patch tokens,patch_inliers >= 20,173,17,156,17,0,0,156,1.0,1.0,1.0,perfect here; best-F1 plateau 14-42 inliers; too slow for all pairs
+"Cascade (shipped, chosen)",cosine >= 0.85 OR (cosine >= 0.75 AND patch_inliers >= 20),173,17,156,17,0,0,156,1.0,1.0,1.0,"embedding compares all pairs, patch confirms band only"

@@ -1,0 +1,39 @@
+{
+  "model": "cascade_shipped",
+  "rule": "cosine >= cos_high OR (cosine >= cos_floor AND patch_inliers >= patch_threshold)",
+  "default_thresholds": {
+    "cos_high": 0.85,
+    "cos_floor": 0.75,
+    "patch_threshold": 20
+  },
+  "samples_evaluated": 173,
+  "positives": 17,
+  "negatives": 156,
+  "excluded_unsure_or_unlabelled": 5,
+  "default_metrics": {
+    "cos_high": 0.85,
+    "cos_floor": 0.75,
+    "patch_threshold": 20,
+    "samples": 173,
+    "positives": 17,
+    "negatives": 156,
+    "TP": 17,
+    "FP": 0,
+    "FN": 0,
+    "TN": 156,
+    "predicted_positive": 17,
+    "predicted_negative": 156,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "specificity": 1.0,
+    "fpr": 0.0,
+    "fnr": 0.0,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0
+  },
+  "grid_rows": 416,
+  "grid_rows_at_best_f1": 332,
+  "best_f1": 1.0,
+  "note": "Thresholds are read on the same 173 labelled pairs they are evaluated on; 17 positives only, so treat the best threshold as a plateau, not a point."
+}
